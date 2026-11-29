@@ -125,7 +125,7 @@ test-suite legacy-test
       -Wno-deprecations
     build-depends:
         base,
-        containers >=0.5 && <0.8,
+        containers >=0.5 && <0.9,
         random
 
 test-suite spec
